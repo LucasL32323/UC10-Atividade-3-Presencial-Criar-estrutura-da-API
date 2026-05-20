@@ -10,5 +10,6 @@ namespace ExoApi.Contexts
         public ExoContext(DbContextOptions<ExoContext> options) : base(options) { }
 
         public DbSet<Projeto> Projetos { get; set; }  // ✔ corrigido: Model correto
+        public DbSet <Usuario> usuarios { get; set;}
     }
 }
